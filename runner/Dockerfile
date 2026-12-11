@@ -4,7 +4,7 @@
 # Imagem OFICIAL do runner (a mesma que o GitHub usa no Kubernetes), com o
 # plugin "docker compose" acrescentado - o job de deploy precisa dele.
 # =============================================================================
-FROM ghcr.io/actions/actions-runner:2.338.2
+FROM ghcr.io/actions/actions-runner:2.339.0
 
 USER root
 RUN mkdir -p /usr/local/lib/docker/cli-plugins \
